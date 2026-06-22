@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GYMKUY: landing page profesional para gimnasio con planes, programas, testimonios, formulario funcional y WhatsApp." />
+  <meta name="keywords" content="gimnasio, fitness, entrenamiento, GYMKUY, planes fitness, Popayán" />
+  <meta name="author" content="Andres Fernando Ruiz Guetio" />
+  <title>GYMKUY - Fitness para lucir bien</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700;900&family=Barlow+Condensed:wght@700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="loader">
+    <h2>GYMKUY</h2>
+    <p>Cargando experiencia fitness...</p>
+  </div>
+
+  <div class="progress-bar" id="progress"></div>
+
+  <header>
+    <nav>
+      <a href="#home" class="logo"><span>💪</span> GYMKUY 🏋️</a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="active">Inicio</a></li>
+        <li><a href="#programs">Programas</a></li>
+        <li><a href="#about">Nosotros</a></li>
+        <li><a href="#pricing">Planes</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="nav-icon" href="#contact" aria-label="Ir a contacto"><i class="ri-user-smile-line"></i></a>
+        <button class="nav-icon menu-btn" id="menu-btn" aria-label="Abrir menú"><i class="ri-menu-line"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="hero-bg-text">FIT</p>
+      <div class="hero-left reveal">
+        <p class="hero-tag">⚡ Mejor centro fitness</p>
+        <h1 class="hero-title">FITNESS PARA <br><span>LUCIR BIEN</span></h1>
+        <p class="hero-sub">Con <strong>GYMKUY</strong> transforma tu físico, mejora tu energía y entrena con acompañamiento profesional.</p>
+        <div class="btn-group">
+          <a href="https://wa.me/573182001700?text=Hola,%20quiero%20información%20sobre%20GYMKUY" target="_blank" class="btn-primary">Únete ahora</a>
+          <a href="#programs" class="btn-secondary">Ver programas</a>
+        </div>
+        <div class="hero-stats">
+          <div><p class="stat-num" data-target="28">0</p><p class="stat-label">Programas<br>de ejercicios</p></div>
+          <div><p class="stat-num" data-target="980">0</p><p class="stat-label">Miembros<br>activos</p></div>
+          <div><p class="stat-num" data-target="180">0</p><p class="stat-label">Entrenadores<br>disponibles</p></div>
+        </div>
+      </div>
+
+      <div class="hero-right reveal">
+        <div class="hero-img-container">
+          <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=1200&auto=format&fit=crop" alt="Persona entrenando en gimnasio" class="hero-img" />
+          <div class="floating-card"><i class="ri-heart-pulse-line"></i><span>Rutinas personalizadas</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs">
+      <p class="section-label">Nuestros programas</p>
+      <h2 class="section-title">Construye un cuerpo increíble</h2>
+      <div class="programs-grid">
+        <article class="programs-card reveal"><div class="programs-bg prog-1"></div><div class="program-content"><p class="program-category">Mente y cuerpo</p><p class="program-name">Bodybalance</p></div></article>
+        <article class="programs-card reveal"><div class="programs-bg prog-2"></div><div class="program-content"><p class="program-category">Baile</p><p class="program-name">Zumba</p></div></article>
+        <article class="programs-card featured reveal"><div class="programs-bg prog-3"></div><div class="program-content"><p class="program-category">Fuerza</p><p class="program-name">Bodypump</p><a href="#contact" class="program-btn">Únete ahora</a></div></article>
+        <article class="programs-card reveal"><div class="programs-bg prog-4"></div><div class="program-content"><p class="program-category">Cardio</p><p class="program-name">Bodystep</p></div></article>
+        <article class="programs-card reveal"><div class="programs-bg prog-5"></div><div class="program-content"><p class="program-category">HIIT</p><p class="program-name">HIIT Potenciado</p></div></article>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="about-section">
+        <div class="about-images reveal">
+          <div class="about-img-card large"><img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=1000&auto=format&fit=crop" alt="Equipos modernos de gimnasio" /></div>
+          <div class="about-img-card"><img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?q=80&w=1000&auto=format&fit=crop" alt="Entrenamiento de fuerza" /></div>
+          <div class="about-img-card"><img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=1000&auto=format&fit=crop" alt="Entrenador guiando rutina" /></div>
+        </div>
+        <div class="about-content reveal">
+          <p class="section-label left">Sobre nosotros</p>
+          <h2 class="section-title left">¿Por qué unirte?</h2>
+          <ul class="about-list">
+            <li><details class="about-item" open><summary><span>🏋️</span> Excelentes instalaciones</summary><p>Equipos modernos, espacios amplios y zonas diseñadas para entrenar con seguridad.</p></details></li>
+            <li><details class="about-item"><summary><span>👨‍🏫</span> Coaches expertos</summary><p>Entrenadores preparados para acompañarte según tu nivel y tus objetivos.</p></details></li>
+            <li><details class="about-item"><summary><span>💬</span> Asesoría personalizada</summary><p>Planes adaptados a tu condición física, tiempo disponible y metas personales.</p></details></li>
+            <li><details class="about-item"><summary><span>⭐</span> Experiencia premium</summary><p>Ambiente motivador, atención cercana y programas pensados para resultados reales.</p></details></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing-section">
+      <p class="section-label">Precios</p>
+      <h2 class="section-title">Nuestros planes especiales</h2>
+      <div class="plans-grid">
+        <article class="plan-card reveal"><p class="plan-badge">🏅 Basic</p><p class="plan-price"><span>$</span>240</p><ul class="plan-features"><li>Entrenamiento guiado</li><li>30 sesiones</li><li>5 sesiones por semana</li><li>Acceso completo al gimnasio</li><li>Acceso a programas grupales</li></ul><a class="plan-cta plan-cta-outline" href="#contact">Elegir plan</a></article>
+        <article class="plan-card featured-plan reveal"><p class="plan-badge">🏆 Premium</p><p class="plan-price"><span>$</span>280</p><ul class="plan-features"><li>Entrenamiento guiado</li><li>60 sesiones</li><li>5 sesiones por semana</li><li>Acceso completo al gimnasio</li><li>Seguimiento personalizado</li></ul><a class="plan-cta plan-cta-solid" href="#contact">Más popular</a></article>
+        <article class="plan-card reveal"><p class="plan-badge">🎖️ Platino</p><p class="plan-price"><span>$</span>320</p><ul class="plan-features"><li>Entrenamiento guiado</li><li>90 sesiones</li><li>Rutina personalizada</li><li>Acceso completo al gimnasio</li><li>Soporte prioritario</li></ul><a class="plan-cta plan-cta-outline" href="#contact">Elegir plan</a></article>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <p class="section-label">Testimonios</p>
+      <h2 class="section-title">Clientes satisfechos</h2>
+      <div class="testimonials-grid">
+        <article class="testimonial-card reveal"><p>“Excelente ambiente, buenos entrenadores y rutinas claras.”</p><strong>Laura Gómez</strong><span>★★★★★</span></article>
+        <article class="testimonial-card reveal"><p>“La página se ve profesional y me ayudó a contactar rápido.”</p><strong>Carlos Méndez</strong><span>★★★★★</span></article>
+        <article class="testimonial-card reveal"><p>“Planes claros, buena atención y diseño muy moderno.”</p><strong>María Torres</strong><span>★★★★★</span></article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact-section">
+        <div class="contact-img reveal"><img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba?q=80&w=1000&auto=format&fit=crop" alt="Persona entrenando en GYMKUY" /></div>
+        <div class="contact-content reveal">
+          <p class="section-label left">Contacto</p>
+          <h2 class="contact-title">¿Tienes alguna pregunta?</h2>
+          <p class="contact-text">Escríbenos y recibe información sobre planes, horarios y promociones.</p>
+
+          <form class="contact-form" action="https://formsubmit.co/andresruiz.16.98@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="Nuevo mensaje desde GYMKUY" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_next" value="http://127.0.0.1:5500/index.html#contact" />
+            <input type="text" name="nombre" class="contact-input" placeholder="Tu nombre" required />
+            <input type="email" name="email" class="contact-input" placeholder="Tu correo electrónico" required />
+            <input type="tel" name="telefono" class="contact-input" placeholder="Tu teléfono" />
+            <textarea name="mensaje" class="contact-input contact-message" placeholder="Escribe tu mensaje" required></textarea>
+            <button class="contact-btn" type="submit">Enviar mensaje</button>
+          </form>
+
+          <p class="form-note">También puedes escribir directamente por WhatsApp: <a href="https://wa.me/573182001700" target="_blank">+57 318 200 1700</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo footer-logo">💪 GYMKUY 🏋️</a>
+        <p>Landing page profesional para gimnasios, entrenadores y negocios fitness.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+          <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+          <a href="#" aria-label="TikTok"><i class="ri-tiktok-fill"></i></a>
+          <a href="#" aria-label="YouTube"><i class="ri-youtube-fill"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Acceso rápido</h4>
+        <ul class="footer-links"><li><a href="#home">Inicio</a></li><li><a href="#programs">Programas</a></li><li><a href="#about">Sobre nosotros</a></li><li><a href="#pricing">Planes</a></li><li><a href="#contact">Contacto</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <ul class="footer-links"><li><a href="#pricing">Planes mensuales</a></li><li><a href="#programs">Entrenamiento</a></li><li><a href="#contact">Asesoría fitness</a></li><li><a href="#about">Entrenadores</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul class="footer-links contact-list">
+          <li><i class="ri-map-pin-line"></i> Popayán, Colombia</li>
+          <li><a href="mailto:andresruiz.16.98@gmail.com"><i class="ri-mail-line"></i> andresruiz.16.98@gmail.com</a></li>
+          <li><a href="https://wa.me/573182001700" target="_blank"><i class="ri-whatsapp-line"></i> +57 318 200 1700</a></li>
+          <li><i class="ri-time-line"></i> Lunes a sábado: 6:00 AM - 10:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 GYMKUY. Todos los derechos reservados.</p>
+      <div class="footer-bottom-links"><a href="#">Términos</a><a href="#">Privacidad</a></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/573182001700?text=Hola,%20quiero%20información%20sobre%20GYMKUY" class="whatsapp" target="_blank" aria-label="Contactar por WhatsApp"><i class="ri-whatsapp-line"></i></a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
